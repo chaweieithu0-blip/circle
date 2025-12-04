@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .circle{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+        
+            border: 1px solid black;
+            animation:movew 2s infinite ;
+            transform: rotate(360deg);
+           
+        }
+        img{
+            border-radius: 50%;
+        }
+        @keyframes  movew{
+             0%{
+                transform: translateX(0);
+                
+
+             }
+             100%{
+                transform: translateX(700px);
+                
+             }
+        }
+    </style>
+</head>
+<body>
+    <div class="circle">
+        <img src="img1.png" alt="" width="200px" height="200px">
+    </div>
+    
+</body>
+</html>
